@@ -1,0 +1,291 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>环球旅行站 | 全球热门目的地展示</title>
+  <meta name="description" content="环球旅行站精选全球热门目的地、旅行路线与灵感内容，帮助你快速发现下一段旅程。">
+  <link rel="preconnect" href="https://images.unsplash.com">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <header class="site-header" id="top">
+    <nav class="nav" aria-label="主导航">
+      <a class="brand" href="#top" aria-label="环球旅行站首页">
+        <span class="brand-mark">环</span>
+        <span>环球旅行站</span>
+      </a>
+      <button class="menu-toggle" type="button" aria-label="打开导航菜单" aria-expanded="false">
+        <span></span>
+        <span></span>
+        <span></span>
+      </button>
+      <div class="nav-links">
+        <a href="#destinations">热门目的地</a>
+        <a href="#routes">精选路线</a>
+        <a href="#inspiration">旅行灵感</a>
+        <a class="nav-cta" href="#contact">规划行程</a>
+      </div>
+    </nav>
+  </header>
+
+  <main>
+    <section class="hero" aria-labelledby="hero-title">
+      <div class="hero-bg" role="img" aria-label="雪山湖泊与旅行风景"></div>
+      <div class="hero-overlay"></div>
+      <div class="hero-content">
+        <p class="eyebrow">Global Travel Picks</p>
+        <h1 id="hero-title">发现值得专程出发的世界风景</h1>
+        <p class="hero-copy">从城市文化、海岛假期到自然探索，环球旅行站帮你快速筛选适合自己的下一站。</p>
+        <div class="hero-actions">
+          <a class="button primary" href="#destinations">浏览目的地</a>
+          <a class="button secondary" href="#routes">查看路线</a>
+        </div>
+      </div>
+      <div class="hero-panel" aria-label="旅行亮点数据">
+        <div>
+          <strong>6</strong>
+          <span>精选目的地</span>
+        </div>
+        <div>
+          <strong>3</strong>
+          <span>主题路线</span>
+        </div>
+        <div>
+          <strong>全年</strong>
+          <span>灵感推荐</span>
+        </div>
+      </div>
+    </section>
+
+    <section class="section intro" aria-labelledby="intro-title">
+      <div class="section-heading">
+        <p class="eyebrow">Start Here</p>
+        <h2 id="intro-title">把复杂选择变成清晰方向</h2>
+      </div>
+      <div class="intro-grid">
+        <article>
+          <span class="mini-icon">01</span>
+          <h3>按心情选目的地</h3>
+          <p>想看展、看海、看极光或体验城市节奏，都能快速找到对应选择。</p>
+        </article>
+        <article>
+          <span class="mini-icon">02</span>
+          <h3>按时间选路线</h3>
+          <p>用 5 日、7 日、10 日路线做参考，减少从零做攻略的压力。</p>
+        </article>
+        <article>
+          <span class="mini-icon">03</span>
+          <h3>按预算做取舍</h3>
+          <p>用预算等级提示预期成本，避免过早陷入细碎价格比较。</p>
+        </article>
+      </div>
+    </section>
+
+    <section class="section destinations" id="destinations" aria-labelledby="destinations-title">
+      <div class="section-heading split">
+        <div>
+          <p class="eyebrow">Destinations</p>
+          <h2 id="destinations-title">全球热门目的地</h2>
+        </div>
+        <p>精选适合第一次规划全球旅行时优先考虑的城市、海岛与自然景观。</p>
+      </div>
+
+      <div class="destination-grid">
+        <article class="destination-card">
+          <img src="https://images.unsplash.com/photo-1540959733332-eab4deabeeaf?auto=format&fit=crop&w=900&q=80" alt="东京城市街景">
+          <div class="card-body">
+            <span class="tag">城市文化</span>
+            <h3>东京，日本</h3>
+            <p>适合喜欢城市漫游、美食、设计小店与博物馆的人。</p>
+            <dl>
+              <div><dt>亮点</dt><dd>街区探索、寿司、展览</dd></div>
+              <div><dt>适合</dt><dd>首次亚洲城市旅行</dd></div>
+            </dl>
+          </div>
+        </article>
+
+        <article class="destination-card">
+          <img src="https://images.unsplash.com/photo-1502602898657-3e91760cbb34?auto=format&fit=crop&w=900&q=80" alt="巴黎埃菲尔铁塔">
+          <div class="card-body">
+            <span class="tag coral">经典浪漫</span>
+            <h3>巴黎，法国</h3>
+            <p>适合把艺术馆、街边咖啡、古典建筑放进行程的人。</p>
+            <dl>
+              <div><dt>亮点</dt><dd>卢浮宫、塞纳河、法式甜点</dd></div>
+              <div><dt>适合</dt><dd>文化与摄影爱好者</dd></div>
+            </dl>
+          </div>
+        </article>
+
+        <article class="destination-card">
+          <img src="https://images.unsplash.com/photo-1537996194471-e657df975ab4?auto=format&fit=crop&w=900&q=80" alt="巴厘岛海滩与棕榈树">
+          <div class="card-body">
+            <span class="tag gold">海岛放松</span>
+            <h3>巴厘岛，印度尼西亚</h3>
+            <p>适合想把海滩、瑜伽、稻田和度假酒店组合起来的人。</p>
+            <dl>
+              <div><dt>亮点</dt><dd>海滩、乌布、日落</dd></div>
+              <div><dt>适合</dt><dd>轻松度假与蜜月</dd></div>
+            </dl>
+          </div>
+        </article>
+
+        <article class="destination-card">
+          <img src="https://images.unsplash.com/photo-1496588152823-86ff7695e68f?auto=format&fit=crop&w=900&q=80" alt="纽约城市天际线">
+          <div class="card-body">
+            <span class="tag blue">都市节奏</span>
+            <h3>纽约，美国</h3>
+            <p>适合喜欢音乐剧、现代艺术、城市天际线和多元街区的人。</p>
+            <dl>
+              <div><dt>亮点</dt><dd>中央公园、百老汇、MoMA</dd></div>
+              <div><dt>适合</dt><dd>高密度城市体验</dd></div>
+            </dl>
+          </div>
+        </article>
+
+        <article class="destination-card">
+          <img src="https://images.unsplash.com/photo-1504829857797-ddff29c27927?auto=format&fit=crop&w=900&q=80" alt="冰岛瀑布与山地景观">
+          <div class="card-body">
+            <span class="tag green">自然探索</span>
+            <h3>冰岛</h3>
+            <p>适合想看瀑布、冰川、火山地貌与极光的人。</p>
+            <dl>
+              <div><dt>亮点</dt><dd>黄金圈、冰川湖、极光</dd></div>
+              <div><dt>适合</dt><dd>自驾与自然风景控</dd></div>
+            </dl>
+          </div>
+        </article>
+
+        <article class="destination-card">
+          <img src="https://images.unsplash.com/photo-1580060839134-75a5edca2e99?auto=format&fit=crop&w=900&q=80" alt="开普敦海岸与桌山">
+          <div class="card-body">
+            <span class="tag rust">山海城市</span>
+            <h3>开普敦，南非</h3>
+            <p>适合把海岸公路、酒庄、桌山和野生动物观察放进同一次旅程的人。</p>
+            <dl>
+              <div><dt>亮点</dt><dd>桌山、好望角、酒庄</dd></div>
+              <div><dt>适合</dt><dd>山海风景与户外旅行</dd></div>
+            </dl>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <section class="section routes" id="routes" aria-labelledby="routes-title">
+      <div class="section-heading">
+        <p class="eyebrow">Routes</p>
+        <h2 id="routes-title">精选路线参考</h2>
+      </div>
+      <div class="route-list">
+        <article class="route-card">
+          <div class="route-meta">
+            <span>7 日</span>
+            <span>预算：中高</span>
+          </div>
+          <h3>城市文化线</h3>
+          <p>东京或巴黎为核心，安排博物馆、街区漫步、特色餐厅和一日近郊。</p>
+          <ul>
+            <li>适合第一次深度城市旅行</li>
+            <li>节奏紧凑但保留自由时间</li>
+            <li>重点体验文化、美食与建筑</li>
+          </ul>
+        </article>
+        <article class="route-card featured">
+          <div class="route-meta">
+            <span>5 日</span>
+            <span>预算：中等</span>
+          </div>
+          <h3>海岛放松线</h3>
+          <p>以巴厘岛为参考，组合海滩、日落、稻田、瑜伽和轻量短途活动。</p>
+          <ul>
+            <li>适合短假期和慢节奏出行</li>
+            <li>减少跨城市移动成本</li>
+            <li>重点体验放松、风景与酒店</li>
+          </ul>
+        </article>
+        <article class="route-card">
+          <div class="route-meta">
+            <span>10 日</span>
+            <span>预算：较高</span>
+          </div>
+          <h3>自然探索线</h3>
+          <p>以冰岛或开普敦为参考，安排自驾、徒步、海岸线与特色自然景观。</p>
+          <ul>
+            <li>适合户外和摄影爱好者</li>
+            <li>需要预留天气弹性</li>
+            <li>重点体验山海、冰川或极光</li>
+          </ul>
+        </article>
+      </div>
+    </section>
+
+    <section class="section inspiration" id="inspiration" aria-labelledby="inspiration-title">
+      <div class="inspiration-image" role="img" aria-label="旅行者在山间道路眺望远方"></div>
+      <div class="inspiration-content">
+        <p class="eyebrow">Inspiration</p>
+        <h2 id="inspiration-title">出发前，先确定这三件事</h2>
+        <div class="tip-list">
+          <article>
+            <h3>旅行节奏</h3>
+            <p>想每天多看几个点，还是给咖啡馆和散步留时间？节奏决定路线密度。</p>
+          </article>
+          <article>
+            <h3>核心体验</h3>
+            <p>先选最想要的体验，再反推城市、住宿与交通，行程会更稳定。</p>
+          </article>
+          <article>
+            <h3>天气窗口</h3>
+            <p>自然目的地尤其依赖季节和天气，建议给关键活动留备用时间。</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="section contact" id="contact" aria-labelledby="contact-title">
+      <div class="contact-copy">
+        <p class="eyebrow">Plan</p>
+        <h2 id="contact-title">留下你的旅行方向</h2>
+        <p>这里是展示型表单，不会保存或提交信息。你可以用它模拟收集旅行偏好，后续再接入真实服务。</p>
+      </div>
+      <form class="travel-form">
+        <label>
+          姓名
+          <input type="text" name="name" placeholder="例如：李女士">
+        </label>
+        <label>
+          想去的目的地
+          <input type="text" name="destination" placeholder="例如：巴黎、冰岛、东京">
+        </label>
+        <label>
+          出行时间
+          <input type="text" name="date" placeholder="例如：2026 年 10 月">
+        </label>
+        <label>
+          联系方式
+          <input type="text" name="contact" placeholder="邮箱或电话">
+        </label>
+        <button type="submit">生成行程意向</button>
+        <p class="form-note" role="status" aria-live="polite">当前为静态展示表单，信息不会被保存。</p>
+      </form>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div>
+      <a class="brand footer-brand" href="#top">
+        <span class="brand-mark">环</span>
+        <span>环球旅行站</span>
+      </a>
+      <p>精选全球目的地与路线灵感，帮助普通旅行者更快开始规划。</p>
+    </div>
+    <div class="footer-links">
+      <a href="#destinations">热门目的地</a>
+      <a href="#routes">精选路线</a>
+      <a href="#contact">规划行程</a>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
