@@ -1,0 +1,80 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>草地守卫小游戏</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <main class="game-shell">
+    <header class="game-header">
+      <div>
+        <h1>草地守卫</h1>
+        <p>先选择植物，再点击草地格子种植；掉落的阳光需要手动点击拾取。</p>
+      </div>
+
+      <button id="startButton" class="primary-button" type="button">开始游戏</button>
+    </header>
+
+    <section class="status-bar" aria-label="游戏状态">
+      <div class="status-card">
+        <span class="status-label">阳光</span>
+        <strong id="sunCount">100</strong>
+      </div>
+      <div class="status-card">
+        <span class="status-label">分数</span>
+        <strong id="scoreCount">0</strong>
+      </div>
+      <div class="status-card">
+        <span class="status-label">当前消耗</span>
+        <strong id="costCount">50</strong>
+      </div>
+      <div class="status-card">
+        <span class="status-label">地图</span>
+        <strong>6 x 9</strong>
+      </div>
+    </section>
+
+    <section class="plant-picker" aria-label="选择植物">
+      <button class="plant-card active" type="button" data-plant="leaf">
+        <span class="plant-preview plant-preview-leaf"></span>
+        <span>
+          <strong>小叶守卫</strong>
+          <small>50 阳光 / 普通弹</small>
+        </span>
+      </button>
+      <button class="plant-card" type="button" data-plant="frost">
+        <span class="plant-preview plant-preview-frost"></span>
+        <span>
+          <strong>冰芽守卫</strong>
+          <small>75 阳光 / 冰弹减速</small>
+        </span>
+      </button>
+      <button class="plant-card" type="button" data-plant="twin">
+        <span class="plant-preview plant-preview-twin"></span>
+        <span>
+          <strong>双芽守卫</strong>
+          <small>100 阳光 / 两连发</small>
+        </span>
+      </button>
+    </section>
+
+    <section class="board-wrap" aria-label="草地战场">
+      <div id="gameBoard" class="game-board"></div>
+    </section>
+
+    <p id="hintText" class="hint-text">点击“开始游戏”后，阳光会从上方掉落，5 秒内点击即可拾取。</p>
+  </main>
+
+  <div id="gameOverPanel" class="game-over-panel" hidden>
+    <div class="game-over-box">
+      <h2>游戏失败</h2>
+      <p>小怪走到了草地最左侧，再试一次吧！</p>
+      <button id="restartButton" class="primary-button" type="button">重新开始</button>
+    </div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
